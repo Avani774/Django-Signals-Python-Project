@@ -1,8 +1,6 @@
-# Python & Django Tasks
+# Django Signals and Python custom class project
 
-This repository contains two projects developed : **Django Signals** and **Python Rectangle Iterator**.
-
-## Repository Structure
+## Project Structure
 
 ```text
 Accuknox/
